@@ -132,6 +132,7 @@
 		justify-content: space-between;
 		margin-block-start: auto;
 		padding-block: var(--block-spacing);
+		grid-column: 2/6;
 
 		a {
 			color: inherit;

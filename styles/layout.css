@@ -25,4 +25,22 @@
 		grid-template-columns: repeat(auto-fit, minmax(min(100%, 578px), 1fr));
 		column-gap: 3rem;
 	}
+
+	.raster {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 2rem;
+		padding: 2rem 0;
+		margin-inline: max(2rem, 10%);
+
+		header {
+			grid-column: 1/5;
+		}
+
+		main {
+			display: grid;
+			grid-column: 1/5;
+			grid-template-columns: subgrid;
+		}
+	}
 }
